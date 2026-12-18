@@ -1,2 +1,2 @@
 # projeto-madeireira-horizonte-salesforce
-Projeto de portfólio Salesforce (Sales Cloud, Service Cloud, Flows, Duplicate Rules e Agentforce) para o cenário fictício Madeireira Horizonte.
+Hands-on Salesforce projects: automação, desenho de processos e configuração em Sales Cloud, Service Cloud e Agentforce, para o cenário fictício Madeireira Horizonte.
